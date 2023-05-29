@@ -8,6 +8,8 @@
 
 # 2 - Variáveis Java
 
+https://github.com/lopeslima/cadernojava/blob/main/Main.java
+
 # 3 - Kotlin
 
 # 4 - Operadores Matemáticos Kotlin
