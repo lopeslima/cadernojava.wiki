@@ -16,6 +16,8 @@ https://github.com/lopeslima/cadernojava/blob/main/main.kt
 
 # 4 - Operadores Matemáticos Kotlin
 
+https://github.com/lopeslima/cadernojava/blob/main/opmatematicos.kt
+
 # 5 - Condição if else Kotlin
 
 https://github.com/lopeslima/cadernojava/blob/main/condicao.kt
