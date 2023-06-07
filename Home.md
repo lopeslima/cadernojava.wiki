@@ -34,3 +34,7 @@ https://github.com/lopeslima/cadernojava/blob/main/classes.java
 
 https://github.com/lopeslima/cadernojava/blob/main/metodos.java
 
+# 9 - Variaveis Booleana
+
+https://github.com/lopeslima/cadernojava/blob/main/variaveisboo.kt
+
