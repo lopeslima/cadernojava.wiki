@@ -28,3 +28,5 @@ https://github.com/lopeslima/cadernojava/blob/main/clssesk.kt
 
 # 7 - Classes em Java
 
+https://github.com/lopeslima/cadernojava/blob/main/classes.java
+
