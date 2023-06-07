@@ -42,3 +42,5 @@ https://github.com/lopeslima/cadernojava/blob/main/variaveisboo.kt
 
 https://github.com/lopeslima/cadernojava/blob/main/fun%C3%A7oesk.kt
 
+# 11 - Funções Kotlin (passando parâmetros e retornando)
+
