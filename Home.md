@@ -32,3 +32,5 @@ https://github.com/lopeslima/cadernojava/blob/main/classes.java
 
 # 8 - Metodos Java
 
+https://github.com/lopeslima/cadernojava/blob/main/metodos.java
+
