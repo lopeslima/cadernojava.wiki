@@ -25,3 +25,6 @@ https://github.com/lopeslima/cadernojava/blob/main/condicao.kt
 # 6 - Classes em Kotlin
 
 https://github.com/lopeslima/cadernojava/blob/main/clssesk.kt
+
+# 7 - Classes em Java
+
