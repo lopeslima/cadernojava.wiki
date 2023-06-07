@@ -40,3 +40,5 @@ https://github.com/lopeslima/cadernojava/blob/main/variaveisboo.kt
 
 # 10 - Funções kotlin
 
+https://github.com/lopeslima/cadernojava/blob/main/fun%C3%A7oesk.kt
+
