@@ -44,3 +44,5 @@ https://github.com/lopeslima/cadernojava/blob/main/fun%C3%A7oesk.kt
 
 # 11 - Funções Kotlin (passando parâmetros e retornando)
 
+https://github.com/lopeslima/cadernojava/blob/main/fun%C3%A7oesk%20passando%20par%C3%A2metros.kt
+
