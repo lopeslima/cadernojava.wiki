@@ -50,4 +50,21 @@ https://github.com/lopeslima/cadernojava/blob/main/fun%C3%A7oesk%20passando%20pa
 
 https://github.com/lopeslima/cadernojava/blob/main/classe%20e%20medodos.kt
 
+# 13 - Tutorial calculadora kotlin 
+
+ println("Ok, digite outro numero: ")
+  var num2=readLine()!!
+  var numero2=num2.toInt()
+  var soma=numero1+numero2
+  println("A soma é: "+soma)
+  //agora inclua as funcionalidades de subtração multiplicação e divisão
+  var sub=numero1-numero2
+  var multi=numero1*numero2
+  var div=numero1/numero2
+  println("A subtração é: "+ sub)
+  println("A multiplicação é: "+ multi)
+  println("A Divisão é: "+ div)
+  
+}
+
 
