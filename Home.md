@@ -55,3 +55,5 @@ https://github.com/lopeslima/cadernojava/blob/main/classe%20e%20medodos.kt
 https://github.com/lopeslima/cadernojava/blob/main/calculadora.kt
 
 # 14 - Ativ 16- equação e raizes
+
+https://github.com/lopeslima/cadernojava/blob/main/equa%C3%A7%C3%A3o.kt
