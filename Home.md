@@ -46,3 +46,6 @@ https://github.com/lopeslima/cadernojava/blob/main/fun%C3%A7oesk.kt
 
 https://github.com/lopeslima/cadernojava/blob/main/fun%C3%A7oesk%20passando%20par%C3%A2metros.kt
 
+# 12 - Classe e metodo kotlin
+
+
