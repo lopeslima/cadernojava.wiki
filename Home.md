@@ -48,4 +48,6 @@ https://github.com/lopeslima/cadernojava/blob/main/fun%C3%A7oesk%20passando%20pa
 
 # 12 - Classe e metodo kotlin
 
+https://github.com/lopeslima/cadernojava/blob/main/classe%20e%20medodos.kt
+
 
