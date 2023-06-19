@@ -53,3 +53,5 @@ https://github.com/lopeslima/cadernojava/blob/main/classe%20e%20medodos.kt
 # 13 - Tutorial calculadora kotlin 
 
 https://github.com/lopeslima/cadernojava/blob/main/calculadora.kt
+
+# 14 - Ativ 16- equação e raizes
